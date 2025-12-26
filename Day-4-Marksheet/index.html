@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Marksheet</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #eef2f3, #d9e4ec);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .marksheet {
+            background: #ffffff;
+            width: 800px;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .header {
+            text-align: center;
+            border-bottom: 2px solid #0a4d8c;
+            padding-bottom: 15px;
+        }
+
+        .header h1 {
+            color: #0a4d8c;
+            font-size: 28px;
+        }
+
+        .header p {
+            font-size: 15px;
+            color: #555;
+        }
+
+        .student-info {
+            display: flex;
+            justify-content: space-between;
+            margin: 25px 0;
+        }
+
+        .student-info p {
+            margin-bottom: 6px;
+            font-size: 15px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        thead {
+            background: #0a4d8c;
+            color: #fff;
+        }
+
+        th,
+        td {
+            padding: 12px;
+            text-align: center;
+            border: 1px solid #ddd;
+            font-size: 15px;
+        }
+
+        tbody tr:nth-child(even) {
+            background: #f5f9ff;
+        }
+
+        .result-section {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 25px;
+        }
+
+        .result-section p {
+            font-size: 16px;
+            margin-bottom: 5px;
+        }
+
+        .result {
+            padding: 12px 35px;
+            border-radius: 25px;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        .result.pass {
+            background: #e6f8ec;
+            color: #1e8e3e;
+            border: 2px solid #1e8e3e;
+        }
+
+        .footer {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 30px;
+            font-size: 14px;
+            color: #444;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="marksheet">
+        <div class="header">
+            <h1>ABC College of Engineering</h1>
+            <p>Semester Examination Marksheet</p>
+        </div>
+
+        <div class="student-info">
+            <div>
+                <p><strong>Name:</strong> <span id="name">Kasundra Khushal </span></p>
+                <p><strong>Roll No:</strong> <span id="roll">8866</span></p>
+            </div>
+            <div>
+                <p><strong>Course:</strong> B.Tech</p>
+                <p><strong>Semester:</strong> 3rd</p>
+            </div>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Subject Code</th>
+                    <th>Subject Name</th>
+                    <th>Max Marks</th>
+                    <th>Obtained Marks</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>CS301</td>
+                    <td>Data Structures</td>
+                    <td>100</td>
+                    <td><span id="sub-1">78</span></td>
+                </tr>
+                <tr>
+                    <td>CS302</td>
+                    <td>Database Systems</td>
+                    <td>100</td>
+                    <td><span id="sub-2">82</span></td>
+                </tr>
+                <tr>
+                    <td>CS303</td>
+                    <td>Operating Systems</td>
+                    <td>100</td>
+                    <td><span id="sub-3">75</span></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="result-section">
+            <div>
+                <p><strong>Total Marks:</strong> <span id="total">235</span> / 300</p>
+                <p><strong>Percentage:</strong> <span id="perce">78.33%</span></p>
+            </div>
+            <div class="result pass">
+                PASS
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>Controller of Examination</p>
+            <p>Date: 15-12-2025</p>
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+
+</body>
+
+</html>

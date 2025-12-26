@@ -1,0 +1,25 @@
+<script>
+
+    let basic_salary = 50000
+    let exp = 5
+    let bonus = null
+    let net_salary = null
+
+    if(basic_salary >= 50000 && exp >=5){
+        bonus = basic_salary * 0.8
+    }else if (basic_salary >= 40000 && exp >= 3){
+        bonus = basic_salary * 0.5
+    }else if (basic_salary >= 20000 && exp >= 2){
+        bonus = basic_salary * 0.3
+    }else{
+        bonus = basic_salary * 0
+    }
+
+    net_salary = basic_salary + bonus
+
+    console.log(`Basic salary : ${basic_salary}`);
+    console.log(`Bonus : ${bonus}`);
+    console.log(`Net salary : ${net_salary}`);
+    
+
+</script>

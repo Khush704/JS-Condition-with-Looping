@@ -1,0 +1,24 @@
+<script>
+
+    let total = 20000
+    let dics = null
+    let netTotal = null
+
+    if(total >= 20000){
+        dics = total * 0.2
+    }else if (total >= 10000){
+        dics = total * 0.1
+    }else if (total >= 5000){
+        dics = total * 0.05
+    }else{
+        dics = total * 0
+    }
+
+    netTotal = total - dics
+
+    console.log(`Total is : ${total}`);
+    console.log(`Discount is : ${dics}`);
+    console.log(`Net Total is : ${netTotal}`);
+    
+
+</script>
